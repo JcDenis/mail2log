@@ -2,7 +2,7 @@
 
 mail2log remplace l'envoi des mails de Dotclear : au lieu d'être envoyés, les mails sont enregistrés dans le journal de Dotclear. C'est un outil pour le développement et les tests.
 
-**Attention : tant que ce plugin est activé, plus aucun mail ne part depuis l'administration.** Ne l'utilisez pas sur un blog en production.
+**Attention : tant que ce plugin est activé, plus aucun mail ne part, ni depuis l'administration, ni depuis le site public** (notifications de commentaires, inscriptions, formulaires de contact…). Ne l'utilisez pas sur un blog en production.
 
 ## Table des matières
 
@@ -18,7 +18,7 @@ Pour lire les mails enregistrés, il faut un plugin qui affiche le journal de Do
 
 ## Utilisation
 
-Installez et activez le plugin : il n'y a rien d'autre à faire. Dès l'activation, les mails que Dotclear envoie depuis l'administration sont stockés dans le journal au lieu d'être envoyés. Cela permet de vérifier le contenu d'un mail sans serveur de messagerie. Le plugin testMail permet par exemple d'envoyer un mail de test.
+Installez et activez le plugin : il n'y a rien d'autre à faire. Dès l'activation, tous les mails que Dotclear et ses plugins envoient, depuis l'administration comme depuis le site public, sont stockés dans le journal au lieu d'être envoyés. Cela permet de vérifier le contenu d'un mail sans serveur de messagerie. Le plugin testMail permet par exemple d'envoyer un mail de test.
 
 Tant que le plugin est actif, le tableau de bord affiche un avertissement : « Le plugin « Mail en log » est activé : les mails ne sont pas envoyés mais enregistrés dans le journal. À n'utiliser que pour le développement. »
 
