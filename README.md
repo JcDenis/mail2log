@@ -17,7 +17,7 @@ A [user guide in French](https://github.com/JcDenis/mail2log/blob/master/docs/fr
 ## REQUIREMENTS
 
 * Dotclear 2.39
-* PHP 8.1+
+* PHP 8.2+
 * A plugin to read log. (dcLog)
 
 ## USAGE
